@@ -1,0 +1,1 @@
+﻿# Quraner Fariwala Constitution

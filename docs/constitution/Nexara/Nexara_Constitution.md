@@ -1,0 +1,1 @@
+﻿# Nexara Sovereign Constitution

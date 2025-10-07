@@ -1,0 +1,22 @@
+site_name: MJDocs
+site_description: MJ Ahmad's Constitutional Archive
+site_author: MJ Ahmad
+theme:
+  name: material
+  language: en
+nav:
+  - Home: index.md
+  - Onboarding: onboarding.md
+  - Architecture: architecture.md
+  - Contributor Guide: contributor_guide.md
+  - Constitution:
+      - Central Constitution: constitution/MJAhmad_Constitution.md
+      - Quraner Fariwala: constitution/QuranerFariwala/QF_Constitution.md
+      - Nexara Sovereign: constitution/Nexara/Nexara_Constitution.md
+      - JALBF: constitution/JALBF/JALBF_Constitution.md
+markdown_extensions:
+  - toc
+  - tables
+  - admonition
+  - footnotes
+  - attr_list
